@@ -5,8 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="07688dd8-cb69-4bcc-810a-a6c7a7114cc4" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Cinema/src/models/Filme.java" beforeDir="false" afterPath="$PROJECT_DIR$/Cinema/src/models/Filme.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Cinema/src/models/Sala.java" beforeDir="false" afterPath="$PROJECT_DIR$/Cinema/src/models/Sala.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -17,24 +18,25 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Class" />
+        <option value="Enum" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "LeandroCamilo09"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;LeandroCamilo09&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/LeandroCamilo09/DESAFIO_JAVA_CINEMA.git",
-    "accountId": "4babaccc-e43f-4a1b-86c2-7a5108584e57"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/LeandroCamilo09/DESAFIO_JAVA_CINEMA.git&quot;,
+    &quot;accountId&quot;: &quot;4babaccc-e43f-4a1b-86c2-7a5108584e57&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
@@ -54,7 +56,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "feature/ingressos",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "B:/Meu_repositorio/estudos/java/DESAFIO_JAVA_CINEMA",
     "onboarding.tips.debug.path": "B:/Meu_repositorio/estudos/java/DESAFIO_JAVA_CINEMA/Cinema/src/Main.java",

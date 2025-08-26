@@ -5,13 +5,30 @@ import java.util.List;
 
 public class Sala {
     private int numeroDaSala;
-    private List<Filme>filmes = new ArrayList<>();
+    private List<Filme>filmes;
+    private List<Cadeira>cadeirasDaSala;
 
     public Sala() {
     }
 
     public Sala(int numeroDaSala) {
         this.numeroDaSala = numeroDaSala;
+        this.filmes = new ArrayList<>();
+        this.cadeirasDaSala = new ArrayList<>();
+    }
+
+    public int getNumeroDaSala() {
+        return numeroDaSala;
+    }
+
+    public List<Cadeira> getCadeirasDaSala() {
+        return cadeirasDaSala;
+    }
+
+    public void setCadeirasDaSala() {
+        for (int i = 0; i <20 ; i++) {
+            this.cadeirasDaSala.add(new Cadeira(i+1));
+        }
     }
 
     public List getFilmes() {
