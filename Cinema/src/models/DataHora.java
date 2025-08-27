@@ -1,14 +1,19 @@
 package models;
 
 import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
 
 public class DataHora {
     private LocalDateTime agora;
+    private DateTimeFormatter formatador;
+    private String dataHoraFormatada;
     private int hora;
     private int minuto;
 
     public DataHora() {
         this.agora = LocalDateTime.now();
+        this.formatador = DateTimeFormatter.ofPattern("yyyy MM dd");
+        this.dataHoraFormatada = agora.format(formatador);
         this.hora = agora.getHour();
         this.minuto = agora.getMinute();
     }
