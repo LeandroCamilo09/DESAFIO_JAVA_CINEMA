@@ -23,6 +23,7 @@ public class Cadastro {
         while (true){
             System.out.println("Digite o nome do filme: ");
             String nomeDoFilme = erroEntradaString(scanner);
+
             System.out.println("Qual o horário do filme: ");
             LocalTime horarioDoFilme = LocalTime.parse(erroEntradaHora(scanner));
 
@@ -30,9 +31,12 @@ public class Cadastro {
             String autoresDoFilme = erroEntradaString(scanner);
             Filme filme = new Filme(nomeDoFilme, horarioDoFilme, autoresDoFilme);
             sala.adicionarFilme(filme);
+
+
             System.out.println("Deseja adicionar mais um filme na sala ("+i+")?\n[1] SIM\n[2] NÃO\n Resposta: ");
             int resposta = erroEntradaInt(scanner);
             scanner.nextLine();
+
             if(resposta == 1){
                 System.out.println("===== Adicionando novo filme =====\n");
             } else if (resposta == 2) {
@@ -54,6 +58,7 @@ public class Cadastro {
         System.out.println("===================================");
         System.out.println("Operação concluida - até a próxima");
         System.out.println("===================================");
+        scanner.nextLine();
     }
 
     public static int erroEntradaInt(Scanner scanner) {
@@ -103,6 +108,7 @@ public class Cadastro {
                 System.out.println("[1] Adicionar filme.\n[2] Remover filme.\n[3] Adicionar Sala.\n[4] Listar Filmes.\n[5] Encerrar Cadastro.");
                 int resposta = erroEntradaInt(scanner);
                 scanner.nextLine();
+
                 if (resposta == 1){
                     System.out.println("Em qual sala deseja adicionar um filme?");
                     for (int i = 0; i <= listaDeSalas.size(); i++) {
@@ -175,6 +181,7 @@ public class Cadastro {
 
         System.out.println("Deseja encerrar o cadastro de filmes?\n[1] SIM\n[2] NÃO\n Resposta:");
         int resposta = erroEntradaInt(scanner);
+
         if(resposta==1){
             System.out.println("CADASTRO CONCLÍDO.");
             System.out.println(getListaDeSalas());

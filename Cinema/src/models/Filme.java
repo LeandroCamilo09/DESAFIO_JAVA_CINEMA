@@ -30,7 +30,7 @@ public class Filme {
     @Override
     public String toString() {
         return  nome + '\'' +
-                ", horario:" + horaDoFilme() + " h\n" +
-                "autores: '" + autores;
+                ", horário:" + horaDoFilme() + " h\n" +
+                "atores: '" + autores;
     }
 }

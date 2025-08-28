@@ -12,7 +12,7 @@ public class DataHora {
 
     public DataHora() {
         this.agora = LocalDateTime.now();
-        this.formatador = DateTimeFormatter.ofPattern("yyyy MM dd");
+        this.formatador = DateTimeFormatter.ofPattern("yyyy/MM/dd");
         this.dataHoraFormatada = agora.format(formatador);
         this.hora = agora.getHour();
         this.minuto = agora.getMinute();
@@ -33,6 +33,10 @@ public class DataHora {
     public float pegandoHoraAtual(){
         float horaAtual = hora + (minuto/100f);
         return horaAtual;
+    }
+
+    public String getDataHoraFormatada() {
+        return dataHoraFormatada + " - " + getHora()+":"+getMinuto()+"h";
     }
 
     public String turno(){

@@ -15,6 +15,7 @@ public class Sala {
         this.numeroDaSala = numeroDaSala;
         this.filmes = new ArrayList<>();
         this.cadeirasDaSala = new ArrayList<>();
+        setCadeirasDaSala();
     }
 
     public int getNumeroDaSala() {
@@ -26,7 +27,7 @@ public class Sala {
     }
 
     public void setCadeirasDaSala() {
-        for (int i = 0; i <20 ; i++) {
+        for (int i = 0; i <30 ; i++) {
             this.cadeirasDaSala.add(new Cadeira(i+1));
         }
     }

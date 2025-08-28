@@ -10,7 +10,7 @@ public class Cadeira {
 
     public Cadeira(int numeroDaCadeira) {
         this.numeroDaCadeira = numeroDaCadeira;
-        this.disponibilidade = false;
+        this.disponibilidade = true;
         this.posicao = obterPosicao();
     }
 
@@ -33,7 +33,7 @@ public class Cadeira {
     public Posicao obterPosicao(){
         if(numeroDaCadeira <11){
             return Posicao.FRENTE;
-        }else if(numeroDaCadeira >10 && numeroDaCadeira<31){
+        }else if(numeroDaCadeira >10 && numeroDaCadeira<21){
             return Posicao.MEIO;
         }else{
             return Posicao.FUNDO;

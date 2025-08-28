@@ -6,7 +6,13 @@
   <component name="ChangeListManager">
     <list default="true" id="07688dd8-cb69-4bcc-810a-a6c7a7114cc4" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Cinema/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Cinema/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Cinema/src/models/Cadastro.java" beforeDir="false" afterPath="$PROJECT_DIR$/Cinema/src/models/Cadastro.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Cinema/src/models/Cadeira.java" beforeDir="false" afterPath="$PROJECT_DIR$/Cinema/src/models/Cadeira.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Cinema/src/models/DataHora.java" beforeDir="false" afterPath="$PROJECT_DIR$/Cinema/src/models/DataHora.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Cinema/src/models/Filme.java" beforeDir="false" afterPath="$PROJECT_DIR$/Cinema/src/models/Filme.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Cinema/src/models/Sala.java" beforeDir="false" afterPath="$PROJECT_DIR$/Cinema/src/models/Sala.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Cinema/src/models/VendaIngresso.java" beforeDir="false" afterPath="$PROJECT_DIR$/Cinema/src/models/VendaIngresso.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16,8 +22,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
         <option value="Enum" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -47,23 +53,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Teste.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;B:/Meu_repositorio/estudos/java/DESAFIO_JAVA_CINEMA&quot;,
-    &quot;onboarding.tips.debug.path&quot;: &quot;B:/Meu_repositorio/estudos/java/DESAFIO_JAVA_CINEMA/Cinema/src/Main.java&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "Application.Teste.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "feature/recibo",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "B:/Meu_repositorio/estudos/java/DESAFIO_JAVA_CINEMA",
+    "onboarding.tips.debug.path": "B:/Meu_repositorio/estudos/java/DESAFIO_JAVA_CINEMA/Cinema/src/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0"
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected="Application.Main">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Main" />
@@ -95,5 +101,15 @@
       <updated>1755301374578</updated>
     </task>
     <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.IndexOutOfBoundsException" package="java.lang" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
